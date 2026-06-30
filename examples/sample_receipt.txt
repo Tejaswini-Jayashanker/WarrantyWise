@@ -1,0 +1,9 @@
+INVOICE / WARRANTY CARD
+Vendor: Bright Home Electronics
+Product: Washing Machine
+Brand: AquaSpin
+Serial Number: WM-AX900-2026
+Purchase Date: 2026-06-01
+Warranty: 24 months
+Total: INR 32999.00
+Notes: Keep this invoice for warranty claims.
